@@ -43,3 +43,20 @@ section {
     border-radius: 12px;
     box-shadow: 0 3px 12px #ddd;
 }
+nav {
+    background-color: #182848;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
